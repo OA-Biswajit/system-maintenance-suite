@@ -1,0 +1,27 @@
+tar: Removing leading `/' from member names
+tar: /home/astra/Documents: Cannot stat: No such file or directory
+tar (child): /home/astra/system_maintenance_suite/backups/backup_2025-11-08_05-34-44.tar.gz: Cannot open: No such file or directory
+tar (child): Error is not recoverable: exiting now
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from member names
+tar: /home/astra/system_maintenance_suite/backups/backup_2025-11-08_06-34-54.tar.gz: file changed as we read it
+tar: Removing leading `/' from member names
+tar: /wipro: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+tar: wipro: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+tar: Removing leading `/' from member names
+tar: /wipro: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+tar: Removing leading `//' from member names
+tar: //wipro: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+tar: Removing leading `/' from member names
+tar: /wipro: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from member names
